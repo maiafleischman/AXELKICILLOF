@@ -169,7 +169,7 @@ dialog td,dialog th{border-bottom:1px solid #E3EAF1;padding:7px 6px;text-align:l
 .banda em{font-style:normal;color:var(--cel)}
 
 /* ---------- 3 imagen ---------- */
-#s3 .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+#s3x .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
 .split{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:10px 0 4px}
 .split i{display:block}
 .leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;margin:6px 0 12px;opacity:.85}
@@ -215,8 +215,8 @@ dialog td,dialog th{border-bottom:1px solid #E3EAF1;padding:7px 6px;text-align:l
 .transv{margin-top:18px;font-size:15px;max-width:90ch}
 
 /* ---------- 6 voz propia ---------- */
-#s6 .bg{position:absolute;inset:0;z-index:0}
-#s6 .bg img{width:100%;height:100%;object-fit:cover;object-position:70% 30%;opacity:.16;filter:grayscale(1)}
+#s4 .bg{position:absolute;inset:0;z-index:0}
+#s4 .bg img{width:100%;height:100%;object-fit:cover;object-position:70% 30%;opacity:.16;filter:grayscale(1)}
 .riesgos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 14px}
 .riesgos .flip{min-height:150px}
 .riesgos .f{background:var(--noche-2);border:1.5px solid rgba(79,179,232,.35)}
@@ -234,16 +234,16 @@ dialog td,dialog th{border-bottom:1px solid #E3EAF1;padding:7px 6px;text-align:l
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center}
 
 /* ---------- 7 mensaje ---------- */
-#s7 .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
-#s7 .slogan{font-size:clamp(36px,4.8vw,70px);font-weight:900;margin:4px 0 10px}
-#s7 .bajada{font-family:var(--t-h);font-weight:700;font-size:clamp(17px,1.6vw,23px);color:var(--cel-d);margin-bottom:18px}
+#s6 .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+#s6 .slogan{font-size:clamp(36px,4.8vw,70px);font-weight:900;margin:4px 0 10px}
+#s6 .bajada{font-family:var(--t-h);font-weight:700;font-size:clamp(17px,1.6vw,23px);color:var(--cel-d);margin-bottom:18px}
 .conceptos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 16px}
 .conceptos .flip{min-height:130px}
 .conceptos .f{background:var(--noche);color:#fff}
 .conceptos .f b{font-family:var(--t-h);font-size:22px;font-weight:900;letter-spacing:-.02em}
 .conceptos .b{background:var(--cel-l);font-size:13.5px;line-height:1.4}
 .corta{background:var(--cel);border-radius:var(--r);padding:16px 20px;font-family:var(--t-h);font-weight:800;font-size:clamp(17px,1.6vw,22px);letter-spacing:-.01em}
-#s7 .foto{aspect-ratio:4/5}
+#s6 .foto{aspect-ratio:4/5}
 .proto{font-size:13.5px;margin-top:14px;display:grid;gap:6px;opacity:.9}
 
 /* ---------- 8 redes ---------- */
@@ -336,6 +336,7 @@ dialog td,dialog th{border-bottom:1px solid #E3EAF1;padding:7px 6px;text-align:l
 .mesa24 .info b{font-family:var(--t-h)}
 .pasos3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
 .pasos3 div{background:var(--hueso);border-radius:16px;padding:14px;font-size:13.5px;line-height:1.4}
+.pasos3.c4{grid-template-columns:repeat(4,1fr)}
 .pasos3 b{font-family:var(--t-h);font-size:16px;display:block;margin-bottom:4px;color:var(--cel-d)}
 .semana{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;font-size:13px;line-height:1.4}
 .semana div{border-top:3px solid var(--cel);padding-top:8px}
@@ -474,8 +475,8 @@ body.present .pager:hover{opacity:1}
   #deck{height:auto;overflow:visible;scroll-snap-type:none}
   .slide{height:auto;min-height:100svh;padding:80px 18px 80px}
   .dots{display:none}
-  .g3,.g4,.stats,.por,.publicos,.conceptos,.pasos3,.semana,.fin,.cruce{grid-template-columns:1fr 1fr}
-  #s1 .wrap,#s3 .wrap,#s7 .wrap,.aai,.obera,.ladob,.reelbox,.r1grid,.spotgrid{grid-template-columns:1fr}
+  .g3,.g4,.stats,.por,.publicos,.conceptos,.pasos3,.pasos3.c4,.semana,.fin,.cruce{grid-template-columns:1fr 1fr}
+  #s1 .wrap,#s3x .wrap,#s6 .wrap,.aai,.obera,.ladob,.reelbox,.r1grid,.spotgrid{grid-template-columns:1fr}
   .qr{flex-wrap:wrap}
   #s1 .retrato{max-width:320px}
   .pub.star{transform:none}
@@ -484,7 +485,7 @@ body.present .pager:hover{opacity:1}
   .hitos{height:170px}
 }
 @media (max-width:560px){
-  .stats,.por,.publicos,.conceptos,.pasos3,.semana,.fin,.cruce,.mitos,.g2{grid-template-columns:1fr}
+  .stats,.por,.publicos,.conceptos,.pasos3,.pasos3.c4,.semana,.fin,.cruce,.mitos,.g2{grid-template-columns:1fr}
   .foda{grid-template-columns:repeat(2,1fr)}
   .actores{grid-template-columns:1fr 1fr}
   .barr{grid-template-columns:110px 1fr 44px}
@@ -544,178 +545,220 @@ body.present .mesa{display:flex}
       <p class="equipo rv d4">Matías Balmaceda · Maia Fleischman · Sofía García · Pilar Peón · Blas Leandro Sires</p>
     </div>
     <figure class="retrato">
-      <img src="fotos/axel-mate.jpg" alt="Axel Kicillof sonriendo con un mate en la mano">
+      <img src="https://maiafleischman.github.io/AXELKICILLOF/fotos/axel-mate.jpg" alt="Axel Kicillof sonriendo con un mate en la mano">
       <span class="tag">axel<br><span>2027</span></span>
     </figure>
   </div>
 </section>
 
-<!-- 2 PUNTO DE PARTIDA -->
-<section class="slide claro" id="s2" data-name="Punto de partida" data-tema="claro">
+<!-- 2 DIAGNOSTICO -->
+<section class="slide claro" id="s2" data-name="Diagnóstico" data-tema="claro">
   <div class="wrap">
     <p class="kick rv">Diagnóstico</p>
     <h2 class="rv d1">Un gobierno desgastado y un laburo que <em>no alcanza</em></h2>
     <div class="stats">
-      <div class="stat rv d1"><span class="big" data-count="58.8" data-dec="1">0</span><span class="big">%</span><p>Desaprueba la gestión de Milei (31,4 % la aprueba).</p><p class="src">Zentrix · ago 2026</p></div>
-      <div class="stat rv d2"><span class="big" data-count="48">0</span><span class="big">%</span><p>Pide un cambio importante de rumbo.</p><p class="src">Brief de la cátedra</p></div>
-      <div class="stat rv d3"><span class="big" data-count="437611">0</span><p>Empleos formales perdidos y 32.290 empresas cerradas desde diciembre de 2023.</p><p class="src">CEPA · 2026</p></div>
-      <div class="stat rv d4"><span class="big" data-count="33.4" data-dec="1">0</span><span class="big">%</span><p>Inflación interanual en septiembre (1,9 % mensual).</p><p class="src">INDEC · 2026</p></div>
+      <div class="stat rv d1"><span class="big" data-count="51">0</span><span class="big">%</span><p>Desaprueba la gestión. 47 % cree que el país va en la dirección incorrecta y 48 % pide un cambio de rumbo.</p><p class="src">Brief · Zentrix oct 2026: 55,5 % desaprueba, 36,2 % aprueba</p></div>
+      <div class="stat rv d2"><span class="big" data-count="58">0</span><span class="big">%</span><p>Dice que el principal problema es la economía. 54 % dice que sus ingresos no alcanzan.</p><p class="src">Brief · CEPA: +31.000 empresas cerradas · INDEC: ≈33 % de inflación</p></div>
+      <div class="stat rv d3"><span class="big" data-count="93">0</span><span class="big">%</span><p>Conoce a Kicillof: 40 % de imagen positiva y 39 % de negativa.</p><p class="src">Brief de la cátedra</p></div>
+      <div class="stat rv d4"><span class="big" data-count="10">0</span><span class="big">%</span><p>Lo asocia con liderazgo y 15 % con cercanía. Un problema de percepción, no de conocimiento.</p><p class="src">Brief de la cátedra</p></div>
     </div>
     <div class="grid g2" style="align-items:start">
       <div class="rv d2">
-        <h3>Lo que más preocupa</h3>
+        <h3>Una imagen partida</h3>
         <div class="bars">
-          <div class="barr"><span>Economía</span><span class="t"><i data-w="58"></i></span><b>58 %</b></div>
-          <div class="barr"><span>Empleo y salarios</span><span class="t"><i data-w="47"></i></span><b>47 %</b></div>
-          <div class="barr"><span>Inseguridad</span><span class="t"><i data-w="34" style="background:var(--tierra)"></i></span><b>34 %</b></div>
+          <div class="barr"><span>PBA</span><span class="t"><i data-w="51" data-max="60"></i></span><b>51 %</b></div>
+          <div class="barr"><span>Total país</span><span class="t"><i data-w="40" data-max="60"></i></span><b>40 %</b></div>
+          <div class="barr"><span>NSE alto</span><span class="t"><i data-w="29" data-max="60" style="background:var(--tierra)"></i></span><b>29 %</b></div>
+          <div class="barr"><span>CABA</span><span class="t"><i data-w="27" data-max="60" style="background:var(--tierra)"></i></span><b>27 %</b></div>
         </div>
-        <p class="src">Brief de la cátedra. La inseguridad crece entre mayores de 50.</p>
+        <p class="src">Imagen positiva. Brief de la cátedra. CB Global Data marca 43,4 % en PBA: usamos el brief como base y lo recalibramos con la primera encuesta propia.</p>
       </div>
       <div class="card rv d3">
-        <h3>Un electorado volátil</h3>
-        <p style="font-size:15px">Crece el "ningunismo". Predomina una mirada privatista (54 % contra 40 % estatista), pero <b>3 de cada 4</b> rechazan recortar educación, salud y cultura.</p>
-        <p class="src">Pulsar UBA · 2025</p>
+        <h3>PBA es un piso, no un techo</h3>
+        <p style="font-size:15px">En septiembre de 2025 Fuerza Patria ganó la provincial por <b>13,6 puntos</b>. Siete semanas después, con la elección nacionalizada, <b>empató</b> con La Libertad Avanza. Ese voto no se da por sentado: hay que ir a buscarlo.</p>
+        <p class="src">Elecciones 2025</p>
       </div>
-    </div>
-    <p class="banda rv d4">El debate sobre el tamaño del Estado favorece a Milei. <em>El debate sobre los ingresos de la gente favorece a Kicillof.</em></p>
-    <p class="src">Supuesto de trabajo: elección presidencial el domingo 24 de octubre de 2027.</p>
-  </div>
-</section>
-
-<!-- 3 IMAGEN Y ACTORES -->
-<section class="slide oscuro" id="s3" data-name="Imagen y actores" data-tema="oscuro">
-  <div class="wrap">
-    <div>
-      <p class="kick rv">Imagen</p>
-      <h2 class="rv d1" style="font-size:clamp(30px,3.6vw,52px)">No hay que instalarlo: hay que cambiar <em>cómo se lo mira</em></h2>
-      <div class="rv d2" style="display:flex;align-items:flex-end;gap:16px">
-        <span class="big" style="font-size:clamp(70px,8vw,120px)"><span data-count="93">0</span>%</span>
-        <p style="padding-bottom:12px">Lo conoce.<br>40 % positiva · 39 % negativa.</p>
-      </div>
-      <div class="split rv d2" aria-label="Imagen positiva 40 %, regular y sin opinión 21 %, negativa 39 %"><i style="width:40%;background:var(--cel)"></i><i style="width:21%;background:rgba(255,255,255,.2)"></i><i style="width:39%;background:var(--tierra)"></i></div>
-      <div class="leg rv d2"><span style="--c:var(--cel)">Positiva</span><span style="--c:rgba(255,255,255,.3)">Regular / sin opinión</span><span style="--c:var(--tierra)">Negativa</span></div>
-      <h3 class="rv d3" style="font-size:17px;margin-top:6px">Con qué lo asocian</h3>
-      <div class="bars rv d3">
-        <div class="barr"><span>Preparación</span><span class="t"><i data-w="30" data-max="35"></i></span><b>30 %</b></div>
-        <div class="barr"><span>Honestidad</span><span class="t"><i data-w="25" data-max="35"></i></span><b>25 %</b></div>
-        <div class="barr"><span>Corrupción</span><span class="t"><i data-w="20" data-max="35" style="background:var(--tierra)"></i></span><b>20 %</b></div>
-        <div class="barr"><span>Cercanía</span><span class="t"><i data-w="15" data-max="35" style="background:#fff;opacity:.6"></i></span><b>15 %</b></div>
-        <div class="barr"><span>Liderazgo</span><span class="t"><i data-w="10" data-max="35" style="background:#fff;opacity:.6"></i></span><b>10 %</b></div>
-        <div class="barr"><span>Consenso</span><span class="t"><i data-w="10" data-max="35" style="background:#fff;opacity:.6"></i></span><b>10 %</b></div>
-      </div>
-      <div class="leg rv d3"><span style="--c:var(--cel)">Fortaleza a reforzar</span><span style="--c:rgba(255,255,255,.6)">Débil, a construir</span><span style="--c:var(--tierra)">Negativo, a neutralizar</span></div>
-      <p class="src rv d4">Imagen positiva por segmento: PBA 51 % · NSE bajo 47 % · menores de 30 45 % · total país 40 % · NSE alto 29 % · CABA 27 %. Brief de la cátedra (2026).</p>
-    </div>
-    <div>
-      <p class="kick rv">Mapa de actores · tocá cada tarjeta · color de cada espacio</p>
-      <div class="actores" id="actores"></div>
     </div>
   </div>
 </section>
 
-<!-- 4 FODA -->
-<section class="slide claro" id="s4" data-name="FODA" data-tema="claro">
+<!-- 3 FODA Y CAMBIO DE MARCO -->
+<section class="slide claro" id="s3" data-name="Cambio de marco" data-tema="claro">
   <div class="wrap">
-    <p class="kick rv">FODA · tocá cada letra</p>
+    <p class="kick rv">FODA y cambio de marco · tocá cada letra</p>
     <h2 class="rv d1">Dónde estamos <em>parados</em></h2>
     <div class="foda rv d2" role="tablist" id="foda"></div>
     <div class="fodalist rv d3" id="fodalist" role="tabpanel" aria-live="polite"></div>
-    <div class="cruce rv d4">
-      <div><b>F × O.</b> Usar la autoridad de economista y la obra demostrable para disputar la agenda económica.</div>
-      <div><b>D × A.</b> La imagen bonaerense y la tensión con CFK se neutralizan con armado federal y voz propia.</div>
+    <div class="cruce rv d3">
+      <div><b>F × O.</b> Disputar la agenda económica con su perfil de economista y su obra.</div>
+      <div><b>D × A.</b> La imagen bonaerense y la tensión interna se responden con armado federal y voz propia.</div>
+    </div>
+    <div class="grid g2 rv d4" style="margin-top:16px">
+      <div class="card"><p class="src" style="margin:0 0 4px">Favorece a Milei</p><h3 style="font-size:clamp(22px,2.2vw,32px);font-weight:900">Más Estado / menos Estado</h3><p style="font-size:15px">El debate sobre el tamaño del Estado.</p></div>
+      <div class="card" style="background:var(--noche);color:#fff"><p class="src" style="margin:0 0 4px;color:var(--cel)">Favorece a Kicillof</p><h3 style="font-size:clamp(22px,2.2vw,32px);font-weight:900;color:var(--cel)">Un Estado que funciona</h3><p style="font-size:15px">Eficaz, moderno y medible. El debate sobre los ingresos de la gente. Ahí vamos a pelear.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 5 ESTRATEGIA -->
-<section class="slide celeste" id="s5" data-name="Estrategia" data-tema="celeste">
+<!-- 4 OBJETIVOS Y VOZ PROPIA -->
+<section class="slide oscuro" id="s4" data-name="Objetivos y voz propia" data-tema="oscuro">
+  <div class="bg"><img src="https://maiafleischman.github.io/AXELKICILLOF/fotos/axel-habla.jpg" alt=""></div>
   <div class="wrap">
-    <p class="kick rv">Estrategia</p>
-    <h2 class="rv d1">No hay que instalarlo: hay que <em>cambiar el marco</em></h2>
-    <p class="lead rv d1">De "más Estado o menos Estado" a <b>un Estado que funciona</b>: eficaz, moderno y medible.</p>
-    <div class="obj rv d2"><span><b>Piso ·</b> principal fuerza opositora y ballotage competitivo</span><span><b>Techo ·</b> ganar en primera vuelta si se profundiza el deterioro</span></div>
+    <p class="kick rv">Objetivos y voz propia</p>
+    <h2 class="rv d1">Metas con números y <em>una voz propia</em></h2>
+    <div class="tools rv d1" style="margin-top:6px"><span class="pill"><b>Mínima ·</b> principal fuerza opositora, ballotage competitivo y ganarlo</span><span class="pill"><b>Máxima ·</b> ganar en primera vuelta si se profundiza el deterioro</span></div>
+    <div class="grid g2" style="align-items:start;margin-top:18px;gap:28px">
+      <div class="rv d2">
+        <table class="redes-t">
+          <thead><tr><th>Objetivo</th><th>Meta</th></tr></thead>
+          <tbody>
+            <tr><td>Imagen negativa</td><td>de 39 % a 35 % o menos</td></tr>
+            <tr><td>Imagen positiva en NSE alto</td><td>de 29 % a 34–37 %</td></tr>
+            <tr><td>Imagen positiva en PBA</td><td>de 51 % a 55 %</td></tr>
+            <tr><td>Brecha con Milei en las 7 provincias de persuasión</td><td>menos de 10 puntos</td></tr>
+            <tr><td>Intención de voto en NSE bajo, medio y jóvenes</td><td>por encima de 45–50 % al cierre</td></tr>
+          </tbody>
+        </table>
+        <p class="src">Metas a calibrar con la primera encuesta propia de campaña.</p>
+      </div>
+      <div class="card rv d3">
+        <h3 style="font-size:clamp(24px,2.4vw,34px);font-weight:900;color:var(--cel)">Ni K ni anti-K</h3>
+        <p style="font-size:15px;margin-top:6px">No habla de Cristina por iniciativa propia: criticarla desmoviliza el núcleo que sostiene el piso; reivindicarla refuerza el rechazo en el voto medio. El único adversario público es Milei. La diferencia no se declara: se demuestra con quién lo acompaña.</p>
+        <p class="pill" style="display:block;margin-top:12px;border-radius:16px">"Tengo respeto por su historia y por los millones que la votaron, pero esta elección es sobre cómo salimos de este presente."</p>
+        <p class="src">Después, pivote a un dato económico o de gestión. Nada más, aunque se repregunte.</p>
+        <button class="btn ghost" data-open="dlg-cont" style="margin-top:10px">Si pasa…</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 PUBLICOS -->
+<section class="slide celeste" id="s5" data-name="Públicos" data-tema="celeste">
+  <div class="wrap">
+    <p class="kick rv">Públicos</p>
+    <h2 class="rv d1">Tres públicos, <em>tres tareas</em></h2>
+    <p class="lead rv d1">Con un candidato ya conocido, lo primero es asegurar que su núcleo vaya a votar. La persuasión sigue siendo decisiva.</p>
     <div class="publicos">
-      <div class="pub rv d2"><span class="kick" style="margin:0">Movilización</span><span class="big"><span data-count="35">0</span>%</span><h3>Núcleo</h3><p>PBA (51 %), NSE bajo (47 %), menores de 30 (45 %). Convertir el apoyo en voto.</p><p class="canal">Territorio · TV y radios del conurbano · WhatsApp de voluntarios · TikTok, Reels y streaming</p></div>
-      <div class="pub star rv d3"><span class="kick" style="margin:0">Persuasión · la elección se define acá</span><span class="big"><span data-count="45">0</span>%</span><h3>Sectores medios y 7 provincias</h3><p>Imagen regular (14 %), sin opinión (7 %). Chubut, La Pampa, Jujuy, Neuquén, Corrientes, Entre Ríos y Misiones. Ganar el voto con datos de gestión.</p><p class="canal">TV abierta y cable · radios y TV provinciales · pauta geolocalizada · timbreo</p></div>
+      <div class="pub star rv d2"><span class="kick" style="margin:0">Movilización · primero, asegurar el piso</span><span class="big"><span data-count="45">0</span>%</span><h3>Núcleo</h3><p>PBA (51 %), NSE bajo (47 %), menores de 30 (45 %). Traducir el apoyo en votos: la ventaja bonaerense se evaporó en siete semanas.</p><p class="canal">Territorio y Mesa Abierta del Conurbano · TV y radios del conurbano · WhatsApp de voluntarios · TikTok, Reels y streaming</p></div>
+      <div class="pub rv d3"><span class="kick" style="margin:0">Persuasión · sigue siendo decisiva</span><span class="big"><span data-count="35">0</span>%</span><h3>Sectores medios y 7 provincias</h3><p>Imagen regular (14 %), sin opinión (7 %). Chubut, La Pampa, Jujuy, Neuquén, Corrientes, Entre Ríos y Misiones. Ganar el voto con datos de gestión.</p><p class="canal">TV abierta y cable · radios y TV provinciales · pauta geolocalizada · timbreo</p></div>
       <div class="pub rv d4"><span class="kick" style="margin:0">Comprensión</span><span class="big"><span data-count="20">0</span>%</span><h3>Rechazo alto</h3><p>CABA, Córdoba, Mendoza, Santa Fe y NSE alto. Que discutan dentro de nuestro marco, sin buscar el voto.</p><p class="canal">Entrevistas técnicas en medios de referencia · hilos con datos en X · clases en YouTube</p></div>
     </div>
-    <p class="transv rv d4"><b>Transversal:</b> el laburo en todas sus formas: asalariados, informales, cuentapropistas, monotributistas, trabajadores de plataformas y changarines. Que alcance, que sea estable y que tenga derechos.</p>
+    <p class="transv rv d4"><b>Sujeto común:</b> quien labura en blanco, en negro, en changas, en una PyME o en una plataforma. Que alcance, que sea estable y que tenga derechos.</p>
     <p class="rv d4" style="margin-top:12px"><button class="btn ghost" data-open="dlg-obj">Ver los 7 objetivos</button></p>
   </div>
   <div class="mesa" data-sillas="10"></div>
 </section>
 
-<!-- 6 RIESGOS -->
-<section class="slide oscuro" id="s6" data-name="Riesgos" data-tema="oscuro">
-  <div class="bg"><img src="fotos/axel-habla.jpg" alt=""></div>
-  <div class="wrap">
-    <p class="kick rv">Riesgos estratégicos · tocá cada tarjeta</p>
-    <h2 class="rv d1">Lo que puede salir mal <em>y cómo lo enfrentamos</em></h2>
-    <p class="lead rv d1">Un solo adversario público: Milei. Las tensiones internas se resuelven adentro y cada ataque se responde con un dato.</p>
-    <div class="riesgos rv d2" id="riesgos"></div>
-    <div class="tools rv d3">
-      <span class="pill">Respuesta única sobre CFK: "Tengo respeto por su historia y por los millones que la votaron, pero esta elección es sobre cómo salimos de este presente."</span>
-      <button class="btn ghost" data-open="dlg-cont">Si pasa…</button>
-    </div>
-  </div>
-</section>
-
-<!-- 7 MENSAJE -->
-<section class="slide claro" id="s7" data-name="Mensaje" data-tema="claro">
+<!-- 6 MENSAJE -->
+<section class="slide claro" id="s6" data-name="Mensaje" data-tema="claro">
   <div class="wrap">
     <div>
-      <p class="kick rv">Slogan</p>
+      <p class="kick rv">Mensaje y metáfora</p>
       <h2 class="slogan rv d1">En nuestra mesa siempre hay <em>silla para uno más.</em></h2>
       <p class="bajada rv d1">Un Estado que funciona: ordenar la economía sin dejar a nadie tirado.</p>
-      <p class="rv d2" style="font-size:15.5px;max-width:64ch"><b>La metáfora.</b> "Nuestra mesa" es un país federal donde se dialoga con las provincias. <b>Es amplia, pero no neutral:</b> convoca a quienes sienten que este rumbo no les cierra. Frente a los gritos y el ajuste, una mesa donde se escucha y se resuelve.</p>
-      <p class="kick rv d2" style="margin:14px 0 0">Tocá cada palabra para ver qué quiere decir</p>
+      <p class="corta rv d2">Que el laburo alcance. Un Estado que funcione, simple y transparente.</p>
+      <p class="rv d2" style="font-size:15.5px;max-width:64ch;margin-top:16px"><b>La metáfora.</b> Una mesa federal, <b>amplia pero no neutral:</b> se sientan los que trabajan, producen y quieren un cambio de rumbo. Frente a los gritos y el ajuste, una mesa donde se escucha y se resuelve. El contraste con Milei, sin agresiones.</p>
+      <p class="rv d2" style="font-size:15.5px;max-width:64ch;margin-top:8px"><b>El mensaje central.</b> Representamos a los argentinos a los que ya no les alcanza: los que laburan en blanco o en negro, los de las changas, quienes sostienen una PyME, los jubilados que cuentan cada peso.</p>
+      <p class="kick rv d3" style="margin:14px 0 0">Tocá cada palabra para ver qué quiere decir</p>
       <div class="conceptos" id="conceptos"></div>
-      <p class="corta rv d3">Que el laburo alcance. Un Estado que funcione, sin dejar a nadie tirado.</p>
       <div class="proto rv d4">
-        <span><b>Corrupción →</b> no polemizar: remitir al dato verificable y al tablero abierto de gestión.</span>
+        <span><b>"La mesa chica" →</b> "La mesa chica es la de este gobierno con los que más tienen. La nuestra tiene 24 provincias."</span>
         <span><b>"Más Estado" →</b> "No quiero más Estado. Quiero un Estado que funcione, que es otra cosa."</span>
       </div>
       <p class="rv d4" style="margin-top:14px"><button class="btn" data-open="dlg-tv">▶ La respuesta en TV: "¿Por qué votarlo?"</button></p>
     </div>
-    <figure class="foto rv d2"><img src="fotos/axel-escuela.jpg" alt="Kicillof con docentes y auxiliares en una escuela de Coronel Suárez" style="object-position:50% 40%"><figcaption>Escuela N.º 12, Coronel Suárez (2022). Wikimedia Commons · CC BY 2.5 AR</figcaption></figure>
+    <figure class="foto rv d2"><img src="https://maiafleischman.github.io/AXELKICILLOF/fotos/axel-escuela.jpg" alt="Kicillof con docentes y auxiliares en una escuela de Coronel Suárez" style="object-position:50% 40%"><figcaption>Escuela N.º 12, Coronel Suárez (2022). Wikimedia Commons · CC BY 2.5 AR</figcaption></figure>
   </div>
 </section>
 
-<!-- 8 REDES -->
-<section class="slide oscuro" id="s8" data-name="Redes" data-tema="oscuro">
+<!-- 7 ESTADO QUE FUNCIONA -->
+<section class="slide oscuro" id="s7" data-name="Estado que funciona" data-tema="oscuro">
   <div class="wrap">
-    <p class="kick">Plan de redes</p>
-    <h2 style="font-size:clamp(30px,4vw,56px);margin-bottom:6px">Cada red, <em>una tarea</em></h2>
-    <div class="tabs" role="tablist" data-tabs="redes">
-      <button role="tab" aria-selected="true" data-p="r2">Las piezas</button>
-      <button role="tab" aria-selected="false" data-p="r1">Estrategia</button>
-      <button role="tab" aria-selected="false" data-p="r4">Una silla más</button>
+    <p class="kick rv">Un Estado que funciona</p>
+    <h2 class="rv d1" style="font-size:clamp(30px,4vw,56px)">No es una consigna: <em>es una propuesta</em></h2>
+    <div class="grid g4 rv d2" style="margin-top:14px">
+      <div class="card"><h3 style="font-size:19px;color:var(--cel)">1 · Tablero abierto de gestión</h3><p style="font-size:14px;margin-top:6px">Tiempos de espera en guardias, obras y compras públicas, con fuente y fecha. Todas las piezas enlazan ahí. Respuesta estructural al 20 % que lo asocia con corrupción.</p></div>
+      <div class="card"><h3 style="font-size:19px;color:var(--cel)">2 · ¿Qué le falta a tu mesa?</h3><p style="font-size:14px;margin-top:6px">La gente carga sus demandas por QR, con consentimiento informado, bajo la Ley 25.326.</p></div>
+      <div class="card"><h3 style="font-size:19px;color:var(--cel)">3 · Estado digital</h3><p style="font-size:14px;margin-top:6px">Que el Estado no pida dos veces el mismo papel, ventanilla única de trámites, compras públicas abiertas e IA con supervisión humana.</p></div>
+      <div class="card"><h3 style="font-size:19px;color:var(--cel)">4 · En todos los canales</h3><p style="font-size:14px;margin-top:6px">El eje tecnológico baja a TV, streaming, el spot, el debate y las redes. Incorpora la devolución de la cátedra.</p></div>
     </div>
-
-    <div class="panel" id="r1" role="tabpanel" hidden>
-      <div class="grid r1grid">
-        <div>
-          <p style="font-size:15px;opacity:.9">Las redes llevan el eje de "Estado sí / Estado no" a <b>eficacia y resultados</b>. Temas: <b>1)</b> laburo e ingresos · <b>2)</b> educación y salud pública · <b>3)</b> lo federal. La seguridad no se evita: se trata con gestión concreta.</p>
-          <table class="redes-t">
-            <thead><tr><th>Público</th><th>Red</th><th>Formato</th><th>Tono</th></tr></thead>
-            <tbody>
-              <tr><td>Núcleo y jóvenes</td><td>TikTok y Reels</td><td>Breve, frecuente, detrás de escena</td><td>Cercano, con humor</td></tr>
-              <tr><td>Persuasión</td><td>Carruseles de IG y Facebook con pauta geolocalizada</td><td>Datos simples, testimonios</td><td>Sereno y propositivo</td></tr>
-              <tr><td>Comprensión</td><td>X y YouTube</td><td>Hilos con datos, clases, entrevistas largas</td><td>Técnico y respetuoso</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div style="display:grid;gap:12px;align-content:start">
-          <div class="card" style="font-size:14px;line-height:1.5"><h3 style="font-size:17px;color:var(--cel)">Reglas de la cuenta oficial</h3>Siempre positiva y propositiva · cada pieza con un dato verificable y su fuente, enlazado al tablero abierto de gestión · simbología partidaria mínima · trabajadores formales e informales en todas las piezas.</div>
-          <div class="qr">
+    <div class="grid g2 rv d3" style="align-items:start;margin-top:16px;gap:28px">
+      <table class="redes-t">
+        <thead><tr><th>Canal</th><th>Cómo baja el eje</th></tr></thead>
+        <tbody>
+          <tr><td>TV y medios de referencia</td><td>Trámites sin papeleo y turnos digitales</td></tr>
+          <tr><td>Streaming</td><td>Cómo participar con el tablero y la plataforma</td></tr>
+          <tr><td>Spot</td><td>Inserto de un turno o trámite digital entre escuelas y centros de salud</td></tr>
+          <tr><td>Debate</td><td>Bloque de apertura sobre Estado digital</td></tr>
+          <tr><td>Redes</td><td>"Estado digital y transparencia", quinto tema prioritario</td></tr>
+        </tbody>
+      </table>
+      <div class="qr">
             <svg viewBox="0 0 21 21" aria-label="QR de ejemplo" role="img"><path fill="#0B2545" d="M0 0h7v7H0zM1 1v5h5V1zM2 2h3v3H2zM14 0h7v7h-7zm1 1v5h5V1zm1 1h3v3h-3zM0 14h7v7H0zm1 1v5h5v-5zm1 1h3v3H2zM8 0h1v2H8zm2 1h2v1h-2zM9 3h3v1H9zm-1 2h2v2H8zm3 0h1v3h-1zM8 8h3v1H8zM0 8h2v1H0zm3 0h3v2H3zm9 1h3v1h-3zm4-1h2v2h-2zm3 0h2v1h-2zM1 10h1v2H1zm4 1h4v1H5zm6-1h1v2h-1zm2 1h2v2h-2zm5 0h3v1h-3zM8 13h2v2H8zm3 0h2v1h-2zm5 0h2v3h-2zm3 1h2v2h-2zM9 16h3v1H9zm4 1h2v2h-2zm-5 2h3v2H8zm8 0h2v2h-2zm3 0h2v2h-2z"/></svg>
             <div><b style="font-family:var(--t-h);font-size:19px">¿Qué le falta a tu mesa?</b><p style="font-size:13.5px;margin-top:4px">Plataforma con QR en timbreos, mesitas y redes. Junta demandas georreferenciadas y alimenta contenidos ("esto nos dijeron en Corrientes") y el Acta de la Mesa Federal.</p></div>
           </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 SPOT -->
+<section class="slide claro" id="s8" data-name="Spot" data-tema="claro">
+  <div class="wrap">
+    <p class="kick">Spot "La mesa larga"</p>
+    <div class="panel" id="a2" role="tabpanel">
+      <div class="spotgrid">
+        <div class="spotvid">
+          <video id="spotV" src="https://maiafleischman.github.io/AXELKICILLOF/piezas/spot-nuestra-mesa.mp4" poster="https://maiafleischman.github.io/AXELKICILLOF/piezas/spot-nuestra-mesa.jpg" controls playsinline preload="metadata"></video>
+          <span class="maq" style="margin-top:8px">Animatic · fotos reales de archivo</span>
+        </div>
+        <div>
+          <h2 style="font-size:clamp(30px,3.6vw,54px)">Spot <em>"La mesa larga"</em> · 60 s</h2>
+          <p style="font-size:14.5px;line-height:1.5">Presentarlo como alternativa capaz de ordenar la economía, recuperar ingresos y garantizar un Estado que funcione. Registro documental, personas reales, luz natural, música instrumental suave y ningún símbolo partidario. No es "todos": es "los que ya no llegan".</p>
+          <div class="spot-det" id="spotDet" aria-live="polite" style="margin-top:12px"></div>
+          <p class="src">Estreno: con PASO, el 17 de julio; sin PASO, el 19 de septiembre. Insertos de escuelas, centros de salud y un turno o trámite digital. Rodaje en junio con plan B de clima; los protagonistas firman cesión de derechos de imagen. Versiones de 60, 30 y 15 segundos (estas, por provincia con pauta geolocalizada). El animatic usa fotos de los lugares; en el rodaje se filma a las personas reales.</p>
+        </div>
+      </div>
+      <div class="spot" id="spot"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 ACCIONES -->
+<section class="slide claro" id="s9" data-name="Acciones" data-tema="claro">
+  <div class="wrap">
+    <p class="kick">Acciones</p>
+    <div class="tabs" role="tablist" data-tabs="acc" style="margin-top:0">
+      <button role="tab" aria-selected="true" data-p="a1">Las cuatro acciones</button>
+      <button role="tab" aria-selected="false" data-p="r2">Piezas para redes</button>
+    </div>
+    <div class="panel" id="a1" role="tabpanel">
+      <div class="aai">
+        <div>
+          <h2 style="font-size:clamp(32px,4.2vw,60px)">La Mesa Larga de las <em>24 provincias</em></h2>
+          <div class="datos-aai"><span>Acción de alto impacto</span><span>Sáb 10 de julio de 2027</span><span>Con PASO: 10/7 · sin PASO: 4/9</span><span>Sin acto partidario, fuera de PBA</span><span>18 h</span><span>Casa Histórica de Tucumán</span></div>
+          <div class="mesa24">
+            <div class="tab" id="mesa24" aria-label="Mesa de 24 tramos, uno por jurisdicción"></div>
+            <p class="info" id="mesaInfo">Unos 150 metros, 24 tramos. Pasá por cada tramo. Kicillof está <b>en el medio, no en la cabecera</b>: primero escucha la ronda de los 24.</p>
+          </div>
+          <div class="pasos3">
+            <div><b>1 · La ronda</b>24 voces: trabajadores formales e informales, productores y emprendedores con un producto regional y una tarjeta: "Lo que mi provincia necesita".</div>
+            <div><b>2 · El Acta</b>Firma del Acta de la Mesa Federal: 24 compromisos armados con las demandas de la plataforma, que después se siguen en el tablero abierto.</div>
+            <div><b>3 · La silla</b>Alguien trae una silla y la mesa se alarga. Placa: "Siempre hay silla para uno más".</div>
+          </div>
+          <div class="pasos3" style="grid-template-columns:1fr 1fr;margin:0">
+            <div><b>1 · Mesa Larga</b>Casa Histórica, Tucumán. Lanzamiento federal, Kicillof en el medio y primero escucha.</div>
+            <div><b>2 · Oberá</b>Crisis yerbatera: laburo, ingresos y federalismo, sin atril ni banderas, con piezas para cada red.</div>
+            <div><b>3 · Mesa Abierta del Conurbano</b>Sáb 2/10: voluntarios, fiscales e intendentes. Jue 30/9: mesa con jóvenes en una universidad pública (La Plata o UBA).</div>
+            <div><b>4 · Cierre en San Justo</b>Jue 21/10, "Nuestra mesa" en La Matanza. El único acto en formato de acto: vuelve a la base.</div>
+          </div>
+        </div>
+        <div>
+          <figure class="foto"><img src="https://maiafleischman.github.io/AXELKICILLOF/fotos/tucuman-casa.jpg" alt="Fachada de la Casa Histórica de la Independencia en Tucumán"><figcaption>Casa Histórica de la Independencia, Tucumán. Foto: Horacio Cambeiro · CC BY-SA 4.0</figcaption></figure>
+          <p class="src" style="margin-top:12px">Imagen: plano de dron con la Casa Histórica de fondo. Prensa: convocatoria 72 h antes, medios de las 24 jurisdicciones, streaming y punto de prensa sin atril. Riesgos: escrache (seguridad discreta), lluvia (carpa), "puesta en escena" (participantes reales y verificables).</p>
         </div>
       </div>
     </div>
-
-    <div class="panel" id="r2" role="tabpanel">
+    <div class="panel" id="r2" role="tabpanel" hidden>
       <div class="piezas">
         <div class="pz-txt">
           <span class="maq">Carrusel · Instagram y Facebook</span>
@@ -740,10 +783,10 @@ body.present .mesa{display:flex}
 
         <div class="phone" aria-label="Celular con el reel de Nuestra mesa">
           <div class="screen rl">
-            <video id="reelV" src="piezas/reel-mesa-larga.mp4" poster="piezas/reel-mesa-larga.jpg" muted loop playsinline preload="metadata"></video>
+            <video id="reelV" src="https://maiafleischman.github.io/AXELKICILLOF/piezas/reel-mesa-larga.mp4" poster="https://maiafleischman.github.io/AXELKICILLOF/piezas/reel-mesa-larga.jpg" muted loop playsinline preload="metadata"></video>
             <div class="sbar"><span>9:41</span><span>●●● ▮</span></div>
             <div class="rlside"><span>♡<small>12,4 mil</small></span><span>💬<small>1.208</small></span><span>➤<small>3.511</small></span></div>
-            <div class="rlfoot"><b><i>ak</i>axelkicillof</b><span>Este sábado, el país se sienta a la mesa. 10/7 · 18 h · Casa Histórica, Tucumán</span></div>
+            <div class="rlfoot"><b><i>ak</i>axelkicillof</b><span>Este sábado, el país se sienta a la mesa larga. 10/7 · 18 h · Casa Histórica, Tucumán</span></div>
             <button class="rlsound" id="reelSnd" aria-label="Activar el sonido del reel">🔇</button>
           </div>
         </div>
@@ -762,91 +805,34 @@ body.present .mesa{display:flex}
             <li>Sábado 10/7 · 18 h · Casa Histórica, Tucumán.</li>
             <li>Placa: "En nuestra mesa siempre hay silla para uno más."</li>
           </ol>
-          <p class="src">Tocá 🔇 para escucharlo con sonido. Maqueta con fotos de archivo: las frases son la propuesta del grupo, no declaraciones reales. <a href="piezas/reel-mesa-larga.mp4" download>Bajar el reel</a></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="panel" id="r4" role="tabpanel" hidden>
-      <div class="ladob">
-        <div>
-          <h3 style="font-size:clamp(26px,3vw,40px);font-weight:900">@unasillamas</h3>
-          <p style="font-size:14.5px;opacity:.9;margin-bottom:12px">Cuenta complementaria con estética de meme, para jóvenes y ningunistas. <b>Nunca anuncia propuestas</b>: eso queda en la oficial. Mito vs. realidad · salimos a preguntar · costado humano · respuesta rápida.</p>
-          <p class="kick" style="margin-bottom:8px">Mito vs. realidad · tocá la tarjeta</p>
-          <div class="mitos" id="mitos"></div>
-        </div>
-        <div class="juego">
-          <p class="kick" style="margin-bottom:6px">Salimos a preguntar · probalo vos</p>
-          <div class="qsel" id="qsel"></div>
-          <p id="gQ" style="font-weight:600"></p>
-          <div class="val" id="gVal">30 %</div>
-          <input type="range" id="gRange" min="0" max="100" value="30" aria-label="Tu respuesta en porcentaje">
-          <button class="btn" id="gGo" style="font-size:15px;padding:10px 18px">Ver el dato real</button>
-          <p class="res" id="gRes" aria-live="polite"></p>
+          <p class="src">Tocá 🔇 para escucharlo con sonido. Maqueta con fotos de archivo: las frases son la propuesta del grupo, no declaraciones reales. <a href="https://maiafleischman.github.io/AXELKICILLOF/piezas/reel-mesa-larga.mp4" download>Bajar el reel</a></p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 9 ACCIONES -->
-<section class="slide claro" id="s9" data-name="Acciones y spot" data-tema="claro">
+<!-- 10 REGLAS ELECTORALES -->
+<section class="slide oscuro" id="s10" data-name="Reglas electorales" data-tema="oscuro">
   <div class="wrap">
-    <p class="kick">Plan de acciones</p>
-    <div class="tabs" role="tablist" data-tabs="acc" style="margin-top:0">
-      <button role="tab" aria-selected="true" data-p="a1">Nuestra mesa</button>
-      <button role="tab" aria-selected="false" data-p="a2">El spot</button>
+    <p class="kick rv">Reglas electorales, segunda vuelta y rivales</p>
+    <h2 class="rv d1" style="font-size:clamp(30px,4vw,56px)">Dos rutas, <em>un mismo plan</em></h2>
+    <div class="tabs" role="tablist" data-tabs="reg">
+      <button role="tab" aria-selected="true" data-p="g1">Rutas y rivales</button>
+      <button role="tab" aria-selected="false" data-p="g2">Calendario con PASO</button>
     </div>
-    <div class="panel" id="a1" role="tabpanel">
-      <div class="aai">
-        <div>
-          <h2 style="font-size:clamp(32px,4.2vw,60px)">Nuestra mesa de las <em>24 provincias</em></h2>
-          <div class="datos-aai"><span>Acción de alto impacto</span><span>Sáb 10 de julio de 2027</span><span>4 semanas antes de las PASO</span><span>18 h</span><span>Casa Histórica de Tucumán</span></div>
-          <div class="mesa24">
-            <div class="tab" id="mesa24" aria-label="Mesa de 24 tramos, uno por jurisdicción"></div>
-            <p class="info" id="mesaInfo">Pasá por cada tramo. Kicillof está <b>en el medio, no en la cabecera</b>: primero escucha la ronda de los 24.</p>
-          </div>
-          <div class="pasos3">
-            <div><b>1 · La ronda</b>24 voces: trabajadores formales e informales, productores y emprendedores con un producto regional y una tarjeta: "Lo que mi provincia necesita".</div>
-            <div><b>2 · El Acta</b>Firma del Acta de la Mesa Federal: 24 compromisos armados con las demandas de la plataforma, publicados completos en la web.</div>
-            <div><b>3 · La silla</b>Alguien trae una silla y la mesa se alarga. Placa: "Siempre hay silla para uno más".</div>
-          </div>
-          <div class="semana">
-            <div><b>Jue 8 · Córdoba</b>PyME metalúrgica y clase pública en la UNC. Pizarrón: "Ordenar ≠ ajustar".</div>
-            <div><b>Vie 9 · La Rioja</b>Día de la Independencia: timbreo federal "Una silla más" en ocho provincias, almuerzo reservado y encuentro de fiscales.</div>
-            <div><b>Sáb 10 · Tucumán</b>Mesitas barriales y, a las 18, Nuestra mesa. Material a medios del interior a las 20.</div>
-          </div>
-        </div>
-        <div>
-          <figure class="foto"><img src="fotos/tucuman-casa.jpg" alt="Fachada de la Casa Histórica de la Independencia en Tucumán"><figcaption>Casa Histórica de la Independencia, Tucumán. Foto: Horacio Cambeiro · CC BY-SA 4.0</figcaption></figure>
-          <p class="src" style="margin-top:12px">Imagen: plano de dron con la Casa Histórica de fondo. Prensa: convocatoria 72 h antes, medios de las 24 jurisdicciones, streaming y punto de prensa sin atril. Riesgos: escrache (seguridad discreta), lluvia (carpa), "puesta en escena" (participantes reales y verificables).</p>
-        </div>
-      </div>
+    <div class="panel" id="g1" role="tabpanel">
+      <div class="pasos3 rv d1" style="grid-template-columns:1fr 1fr auto 1fr;align-items:stretch">
+      <div class="card"><b style="font-family:var(--t-h);font-size:17px;color:var(--cel)">Si hay PASO</b>Lanzamiento de la precandidatura el 10/7 y spot el 17/7. Se compite con propuestas, nunca con ataques: Uñac es el rival interno.</div>
+      <div class="card"><b style="font-family:var(--t-h);font-size:17px;color:var(--cel)">Si no hay PASO</b>Lanzamiento el 4/9 y spot el 19/9. Si se elimina el debate obligatorio: ir a todos y uno propio por streaming, "silla vacía".</div>
+      <div style="display:flex;align-items:center;font-size:32px;padding:0 4px;background:none;color:var(--cel)" aria-hidden="true">→</div>
+      <div class="card" style="border:1.5px solid var(--tierra)"><b style="font-family:var(--t-h);font-size:17px;color:var(--tierra)">Segunda vuelta</b>El marco no cambia; sí a quién le hablamos: votantes de Gebel, de Provincias Unidas e indecisos. Gobierno de la mesa federal y "Una mesa más: el ballotage".</div>
     </div>
-    <div class="panel" id="a2" role="tabpanel" hidden>
-      <div class="spotgrid">
-        <div class="spotvid">
-          <video id="spotV" src="piezas/spot-nuestra-mesa.mp4" poster="piezas/spot-nuestra-mesa.jpg" controls playsinline preload="metadata"></video>
-          <span class="maq" style="margin-top:8px">Animatic · fotos reales de archivo</span>
-        </div>
-        <div>
-          <h2 style="font-size:clamp(30px,3.6vw,54px)">Spot <em>"Nuestra mesa"</em> · 60 s</h2>
-          <p style="font-size:14.5px;line-height:1.5">Presentarlo como alternativa capaz de ordenar la economía, recuperar ingresos y garantizar un Estado que funcione. Registro documental, personas reales, luz natural, música instrumental suave.</p>
-          <div class="spot-det" id="spotDet" aria-live="polite" style="margin-top:12px"></div>
-          <p class="src">Estreno el 19 de julio, con el inicio de la publicidad audiovisual de las PASO, y segunda ola el 19 de septiembre para las generales. Versiones de 60, 30 y 15 segundos (una por protagonista, con pauta en su provincia). El animatic usa fotos de los lugares; en el rodaje se filma a las personas reales.</p>
-        </div>
-      </div>
-      <div class="spot" id="spot"></div>
+      <p class="kick" style="margin:14px 0 8px">Diferenciación según quién está enfrente · tocá cada tarjeta</p>
+      <div class="actores" id="actores"></div>
     </div>
-  </div>
-</section>
-
-<!-- 10 CALENDARIO -->
-<section class="slide oscuro" id="s10" data-name="Calendario" data-tema="oscuro">
-  <div class="wrap">
-    <p class="kick rv">Calendario · con PASO</p>
-    <h2 class="rv d1" style="font-size:clamp(30px,4vw,56px)">Del lanzamiento a <em>la segunda vuelta</em></h2>
-    <div class="etapas2 rv d2">
+    <div class="panel" id="g2" role="tabpanel" hidden>
+      <div class="etapas2 rv d2">
       <span style="--c:#9DB3C6">Precampaña<small>feb–abr</small></span>
       <span style="--c:#BFDDF3">Instalación y spot<small>may–jun</small></span>
       <span style="--c:#7CC8F0">Lanzamiento y PASO<small>10/7–8/8</small></span>
@@ -864,19 +850,21 @@ body.present .mesa{display:flex}
       <ul class="cal-lista" id="calLista"></ul>
       <div class="cal-leg"><span class="t-aai">Alto impacto</span><span class="t-ai">Intermedia</span><span class="t-ao">Operativa</span><span class="t-el">Elección</span><span class="t-deb">Debate</span><span class="cal-hint">Pasa solo cada pocos segundos · tocá un mes para frenarlo</span></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 11 CIERRE -->
 <section class="slide celeste" id="s11" data-name="Cierre" data-tema="celeste">
   <div class="wrap fin-wrap">
-    <p class="kick rv">Nuestra mesa</p>
-    <p class="bienvenida rv d1">Bienvenido a nuestra mesa. <em>Siempre hay lugar para uno más.</em></p>
+    <p class="kick rv">Cierre</p>
+    <p class="bienvenida rv d1">En nuestra mesa siempre hay <em>silla para uno más.</em></p>
     <div class="fin rv d2">
       <div>De <b>cuánto Estado</b> a <b>si el Estado funciona</b>.</div>
-      <div>Del <b>ajuste</b> a <b>si el laburo alcanza</b>.</div>
+      <div>De la <b>macro</b> al <b>laburo que alcance</b>.</div>
       <div>De la <b>figura bonaerense</b> a un <b>liderazgo federal</b>.</div>
     </div>
+    <p class="lead rv d3" style="max-width:80ch"><b>Gracias, y esperamos que nos contraten.</b> Movilizar el núcleo, persuadir a las provincias del medio con datos verificables y hacer que los públicos hostiles discutan en nuestro marco. Con una voz propia que se demuestra con hechos.</p>
     <p class="rv d3" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn ghost" data-open="dlg-fuentes">Método y fuentes</button><a class="btn ghost" href="#s1">Volver al inicio</a></p>
     <p class="pie">Seminario: Consultoría y Comunicación Política Aplicada · UBA · Grupo 2 · Matías Balmaceda · Maia Fleischman · Sofía García · Pilar Peón · Blas Leandro Sires</p>
   </div>
@@ -889,13 +877,14 @@ body.present .mesa{display:flex}
   <h3>Los 7 objetivos secundarios</h3>
   <ol>
     <li><b>Reforzar fortalezas y neutralizar debilidades.</b> Apropiarse de la agenda de empleo, ingresos, educación y salud. Cada dato de gestión, con su fuente.</li>
-    <li><b>Movilizar el núcleo.</b> Llevar la intención de voto efectiva en NSE bajo, medio y jóvenes por encima del 45–50 % al cierre y reducir el "sin opinión" (7 %).</li>
-    <li><b>Bajar la imagen negativa.</b> Reducir el 39 % general y sumar entre 5 y 8 puntos en CABA y NSE alto.</li>
+    <li><b>Movilizar el núcleo.</b> Llevar la intención de voto efectiva en NSE bajo, medio y jóvenes por encima del 45–50 % al cierre y reducir el "sin opinión" (7 %). Llevar la imagen positiva en PBA de 51 % a 55 %.</li>
+    <li><b>Bajar la imagen negativa.</b> De 39 % a 35 % o menos, y subir la positiva en NSE alto de 29 % a 34–37 %.</li>
     <li><b>Cambiar el eje.</b> De "Estado sí / Estado no" a un Estado que funciona: eficaz, moderno y medible.</li>
-    <li><b>Ampliar el mapa competitivo.</b> Brecha con Milei de menos de dos dígitos en Chubut, La Pampa, Jujuy, Neuquén, Corrientes, Entre Ríos y Misiones (Zentrix).</li>
+    <li><b>Ampliar el mapa competitivo.</b> Brecha con Milei de menos de 10 puntos en Chubut, La Pampa, Jujuy, Neuquén, Corrientes, Entre Ríos y Misiones (Zentrix).</li>
     <li><b>Coalición federal</b> con gobernadores, intendentes de otros partidos, cooperativas y PyMEs, para compensar el déficit de consenso (10 %).</li>
-    <li><b>Voz propia, ni K ni anti-K.</b></li>
+    <li><b>Voz propia, ni K ni anti-K.</b> La diferencia no se declara: se demuestra con quién lo acompaña.</li>
   </ol>
+  <p class="src">Metas planteadas como punto de partida: se calibran con la primera encuesta propia de campaña.</p>
 </dialog>
 <dialog id="dlg-cont"><button class="x" aria-label="Cerrar">×</button>
   <h3>Escenarios de contingencia</h3>
@@ -923,7 +912,7 @@ body.present .mesa{display:flex}
     <tr><td>6</td><td>Región Pampeana</td><td>Indecisos</td><td>D1–D2</td><td>50–70</td></tr>
     <tr><td>7</td><td>Cuyo</td><td>Opositores al peronismo</td><td>C2–C3</td><td>36–49</td></tr>
   </tbody></table>
-  <p><b>Fuentes:</b> Brief de la cátedra (2026) · Zentrix (2026), aprobación de gestión · CEPA (2026), empresas y empleo registrado · INDEC (2026), IPC y capacidad instalada · BCRA (2026), REM · Pulsar UBA (2025), informes 1 y 4 · CB Consultora (junio 2026), ranking de gobernadores · Argentina Federal (2026) · CIN (2026), financiamiento universitario.</p>
+  <p><b>Fuentes:</b> Brief de la cátedra (2026) · Zentrix (octubre 2026), aprobación de gestión · CEPA (2026), empresas con empleados registrados (SRT) y empleo registrado · INDEC (2026), IPC y capacidad instalada · BCRA (2026), REM · Pulsar UBA (2025), informes 1 y 4 · CB Consultora (junio 2026), ranking de gobernadores · CB Global Data (2026), imagen en PBA (43,4 %; el plan usa el 51 % del brief como base) · Elecciones 2025 (PBA) · Argentina Federal (2026) · CIN (2026), financiamiento universitario.</p>
   <p style="margin-top:12px"><b>Fotos:</b> imágenes reales de archivo con licencia libre, tomadas de Wikimedia Commons. Se usan como maqueta: los textos sobre las fotos son propuestas del grupo.</p>
   <ul id="creditos" style="font-size:12.5px;margin-top:8px"></ul>
 </dialog>
@@ -969,7 +958,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.ta
 slides.forEach(s=>io.observe(s));
 function track(){const mid=innerHeight/2;
   if(window.syncS8) syncS8();
-  const sv=document.getElementById('spotV'), r9=document.getElementById('s9').getBoundingClientRect(); if(sv && !sv.paused && (r9.bottom<innerHeight*.3 || r9.top>innerHeight*.7)) sv.pause();
+  const sv=document.getElementById('spotV'), r9=document.getElementById('s8').getBoundingClientRect(); if(sv && !sv.paused && (r9.bottom<innerHeight*.3 || r9.top>innerHeight*.7)) sv.pause();
   slides.forEach(s=>{const r=s.getBoundingClientRect(); if(r.top<innerHeight*.85 && r.bottom>innerHeight*.15 && !s.classList.contains('in')){s.classList.add('in'); enter(s);}}); const i=slides.findIndex(s=>{const r=s.getBoundingClientRect(); return r.top<=mid && r.bottom>mid;}); if(i>=0 && i!==cur) setCur(i);}
 deck.addEventListener('scroll',track,{passive:true}); addEventListener('scroll',track,{passive:true}); cur=-1; setTimeout(track,60); addEventListener('load',track); addEventListener('resize',track);
 addEventListener('keydown',e=>{ if(document.querySelector('dialog[open]')) return; if(['INPUT','TEXTAREA'].includes(document.activeElement.tagName)) return;
@@ -1051,25 +1040,14 @@ function flip(front,back,cls){const b=el('button','flip '+(cls||''),'<span class
 ].forEach(a=>{ const c=flip('<i>'+a[1]+'</i><b>'+a[0]+'</b><small>Tocá →</small>','<span><strong>'+a[4]+'</strong>'+a[5]+'</span>'); c.style.setProperty('--pc',a[2]); c.style.setProperty('--pt',a[3]); $('#actores').appendChild(c); });
 
 /* foda */
-const F={f:['Fortalezas',['93 % de conocimiento nacional: no hay que instalar al candidato.','Base en PBA: 51 % de imagen positiva, estructura e intendentes propios.','Casi siete años de gestión en la provincia más grande del país.','Obra demostrable: 1.461 aulas, 327 edificios educativos y 206 centros de salud.','Atributos de preparación (30 %) y honestidad (25 %).']],
- o:['Oportunidades',['La economía es el principal problema (58 %) y el candidato es economista.','Desgaste del gobierno: 58,8 % de desaprobación y 48 % pide cambio de rumbo.','No hay otro espacio opositor capaz de ser la alternativa.','Consenso en defensa de la educación, la salud y la universidad pública.','Posibilidad de sumar gobernadores, intendentes de otros partidos y PyMEs.']],
- d:['Debilidades',['Imagen negativa casi igual a la positiva (39 % contra 40 %).','Débil asociación con inflación, economía y seguridad.','Bajo liderazgo (10 %), consenso (10 %) y cercanía (15 %).','20 % lo asocia con la corrupción.','Imagen de "figura bonaerense": 27 % positiva en CABA y 29 % en NSE alto.']],
- a:['Amenazas',['Fragmentación del peronismo.','Tensión con CFK: romper debilita el piso; depender limita la proyección.','Polarización: confrontar solo con Milei no resuelve las dudas sobre su capacidad de gobernar.','Inseguridad (34 %) como flanco vulnerable.','Su paso por el Ministerio de Economía (YPF, inflación) como blanco de los rivales.']]};
+const F={f:['Fortalezas',['93 % de conocimiento nacional: no hay que instalar al candidato.','Base propia en PBA: 51 % de imagen positiva (brief), estructura e intendentes propios.','Casi siete años de gestión en la provincia más grande del país.','Obra demostrable: 1.461 aulas, 327 edificios educativos y 206 centros de salud.','Atributos de preparación (30 %) y honestidad (25 %).']],
+ o:['Oportunidades',['La economía es el principal problema (58 %) y el candidato es economista.','Desgaste del gobierno: 51 % desaprueba (55,5 % según Zentrix) y 48 % pide cambio de rumbo.','No hay otro espacio opositor capaz de ser la alternativa.','Consenso en defensa de la educación, la salud y la universidad pública.','Posibilidad de sumar gobernadores, intendentes de otros partidos y PyMEs.']],
+ d:['Debilidades',['Imagen negativa casi igual a la positiva (39 % contra 40 %).','No se lo asocia lo suficiente con la economía ni con la seguridad.','Bajo liderazgo (10 %), consenso (10 %) y cercanía (15 %).','20 % lo asocia con la corrupción.','Imagen de "figura bonaerense": 27 % positiva en CABA y 29 % en NSE alto.']],
+ a:['Amenazas',['Fragmentación del peronismo.','Tensión con CFK: romper debilita el piso; depender limita la proyección.','Polarización: confrontar con Milei no alcanza para demostrar que puede gobernar.','Inseguridad (34 %) como flanco vulnerable.','Su paso por el Ministerio de Economía (YPF, inflación) como blanco de los rivales.']]};
 const fw=$('#foda'), fl=$('#fodalist');
 Object.entries(F).forEach(([k,v],i)=>{const b=el('button',null,'<span class="L">'+k.toUpperCase()+'</span><span>'+v[0]+'</span>'); b.dataset.k=k; b.setAttribute('role','tab'); b.onclick=()=>selF(k); fw.appendChild(b);});
 function selF(k){[...fw.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k)); fl.className='fodalist rv'+((k==='d'||k==='a')?' neg':''); fl.innerHTML='<ul>'+F[k][1].map(x=>'<li>'+x+'</li>').join('')+'</ul>'; fl.style.opacity=1; fl.style.transform='none';}
 selF('f');
-
-/* riesgos */
-[['La interna con CFK','"Sos Cristina": romper debilita el piso; reivindicar limita la proyección.','Silencio estratégico','No habla de CFK por iniciativa propia. Respuesta única, disciplina de voceros, sin simbología K y vínculo con el núcleo en el territorio.',1],
- ['PASO y fragmentación','Uñac, Massa y Grabois compiten por el mismo voto.','Competir sin romper','Se compite con propuestas, nunca con ataques entre compañeros. Después de las PASO, mesa de la unidad con quienes compitieron.'],
- ['Pasado como ministro','YPF, inflación y deuda como ataque recurrente.','Hacerse cargo y pivotear','"Tomé decisiones en otro contexto y me hago cargo. Hoy la pregunta es por qué con este modelo a la gente no le alcanza."'],
- ['Campaña negativa por corrupción','El 20 % ya lo asocia con la corrupción.','Transparencia verificable','No polemizar. Todos los datos de gestión están en el tablero abierto, con su fuente: "Pueden verificarlos esta misma noche".'],
- ['Inseguridad','Preocupación del 34 % y flanco propio de la gestión en PBA.','No esquivar','Mesa de la seguridad en el conurbano: reconocer el problema, dar un dato propio y presentar un plan federal con mapa del delito abierto.'],
- ['Figura bonaerense','27 % de imagen positiva en CABA y 29 % en NSE alto.','Armado federal','Lanzamiento en Tucumán, recorridas en las 7 provincias de persuasión y pauta geolocalizada con economías regionales.'],
- ['Sobreideologización','Perder al votante que decide por resultados.','Hablar de resultados','No "más Estado": un Estado que funcione. Datos simples, testimonios y gestión comparada.'],
- ['"La mesa chica"','Que los rivales den vuelta la metáfora.','Inoculación','"La mesa chica es la de este gobierno con los que más tienen. La nuestra tiene 24 provincias y siempre una silla más."']
-].forEach(r=>{ const c=flip('<i>Riesgo</i><span><b>'+r[0]+'</b><p>'+r[1]+'</p></span><small>Cómo lo enfrentamos →</small>','<span><strong>'+r[2]+'</strong>'+r[3]+'</span>'); if(r[4]) c.classList.add('k'); $('#riesgos').appendChild(c); });
 
 /* conceptos */
 [['Laburo','que alcance','En todas sus formas. El problema no es solo tener trabajo: es que el ingreso alcance y sea estable.'],
@@ -1079,7 +1057,7 @@ selF('f');
 
 /* carrusel en el celular */
 const CAR=['01','02','03','04','05','06'], tr=$('#carru .track'), cd=$('#carruDots'); let ci=0, ctimer=null;
-CAR.forEach((n,i)=>{const im=document.createElement('img'); im.src='piezas/carrusel/'+n+'.jpg'; im.alt='Placa '+(i+1)+' del carrusel de Oberá'; tr.appendChild(im); cd.appendChild(document.createElement('i'));});
+CAR.forEach((n,i)=>{const im=document.createElement('img'); im.src='https://maiafleischman.github.io/AXELKICILLOF/piezas/carrusel/'+n+'.jpg'; im.alt='Placa '+(i+1)+' del carrusel de Oberá'; tr.appendChild(im); cd.appendChild(document.createElement('i'));});
 function showC(i){ci=(i+CAR.length)%CAR.length; tr.style.transform='translateX('+(-100*ci)+'%)'; [...cd.children].forEach((d,j)=>d.classList.toggle('on',j===ci));}
 function restartC(){clearInterval(ctimer); if(!reduce) ctimer=setInterval(()=>showC(ci+1),3000);}
 showC(0);
@@ -1089,28 +1067,10 @@ $('#carru').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClie
 const V=$('#reelV'), pasos=$$('#pasos li'), marcas=[0,4,6,10,14,18,22,26,30];
 V.addEventListener('timeupdate',()=>{let k=0; marcas.forEach((m,j)=>{if(V.currentTime>=m) k=j;}); pasos.forEach((p,j)=>p.classList.toggle('on',j===k));});
 $('#reelSnd').onclick=()=>{ V.muted=!V.muted; if(V.paused) V.play().catch(()=>{}); $('#reelSnd').textContent=V.muted?'🔇':'🔊'; $('#reelSnd').setAttribute('aria-label',V.muted?'Activar el sonido del reel':'Silenciar el reel'); };
-const piezas=$('#r2'), s8=$('#s8'); let s8vis=false;
+const piezas=$('#r2'), s8=$('#s9'); let s8vis=false;
 function syncPiezas(){ if(!piezas.hidden && s8vis){restartC(); if(!reduce) V.play().catch(()=>{});} else {clearInterval(ctimer); V.pause();} }
 new IntersectionObserver(es=>es.forEach(e=>{s8vis=e.isIntersecting; syncPiezas();}),{threshold:.3}).observe(s8);
 window.syncS8=()=>{const r=s8.getBoundingClientRect(), v=r.top<innerHeight*.7 && r.bottom>innerHeight*.3; if(v!==s8vis){s8vis=v; syncPiezas();}};
-
-/* mitos */
-[['"Kicillof es un dirigente solo bonaerense"','24','jurisdicciones en la mesa: el lanzamiento es en Tucumán, no en La Plata.','Plan de campaña'],
- ['"El país banca el rumbo"','58,8 %','desaprueba la gestión de Milei.','Zentrix · ago 2026'],
- ['"Nadie quiere cambiar nada"','48 %','quiere un cambio importante de rumbo.','Brief de la cátedra'],
- ['"Kicillof quiere más Estado"','Que funcione','Ni ausente ni inflado: se mide con resultados.','Pregunta incómoda #1']
-].forEach(m=>$('#mitos').appendChild(flip('<small>Mito</small>'+m[0]+'<small>tocá →</small>','<small>Realidad</small><span><strong'+(m[1].length>6?' style="font-size:22px"':'')+'>'+m[1]+'</strong><p>'+m[2]+'</p></span><small>'+m[3]+'</small>')));
-
-/* juego */
-const qs=[{l:'Desaprobación',q:'¿Qué porcentaje desaprueba la gestión de Milei?',r:58.8,s:'Zentrix, agosto 2026.'},
- {l:'Cambio de rumbo',q:'¿Cuántos piden un cambio importante de rumbo?',r:48,s:'Brief de la cátedra.'},
- {l:'Educación y salud',q:'¿Cuántos rechazan recortar educación, salud y cultura?',r:75,s:'Pulsar UBA (3 de cada 4).'}];
-let qi=0; const rng=$('#gRange');
-qs.forEach((q,i)=>{const b=el('button',null,q.l); b.type='button'; b.onclick=()=>setQ(i); $('#qsel').appendChild(b);});
-function setQ(i){qi=i; [...$('#qsel').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j)); $('#gQ').textContent=qs[i].q; $('#gRes').textContent='Elegí un número y tocá "Ver el dato real".';}
-rng.oninput=()=>$('#gVal').textContent=rng.value+' %';
-$('#gGo').onclick=()=>{const q=qs[qi], d=Math.abs(rng.value-q.r); $('#gRes').innerHTML='<b style="font-family:var(--t-h);font-size:22px;color:var(--cel)">'+q.r.toLocaleString('es-AR')+' %</b> · '+(d<=5?'¡Casi exacto! 🎯':d<=15?'Cerca, pero no tanto.':'Ups, lejos 😅')+' <span class="src" style="display:block">'+q.s+'</span>';};
-setQ(0);
 
 /* mesa 24 */
 const prov=['Jujuy','Salta','Formosa','Chaco','Misiones','Corrientes','Catamarca','Tucumán','Santiago del Estero','La Rioja','San Juan','Córdoba','Santa Fe','Entre Ríos','Mendoza','San Luis','Buenos Aires','CABA','La Pampa','Neuquén','Río Negro','Chubut','Santa Cruz','Tierra del Fuego'];
@@ -1139,8 +1099,8 @@ const SP=[['0:00','Enfermera · conurbano','Me levanto a las cinco. A las siete 
  ['0:24','Estudiante · Jujuy','Soy la primera de mi familia en la universidad. Y a la noche reparto para pagarme el viaje.'],
  ['0:30','Obrero · Chubut','Trabajo todo el día, en negro, con miedo a quedarme sin nada.'],
  ['0:36','Todos llegan a la mesa','Este país está lleno de gente que trabaja, produce y se esfuerza todos los días.'],
- ['0:44','Kicillof a cámara','Podemos ordenar la economía, que el laburo alcance y tener un Estado que funcione. Sin dejar a nadie tirado.'],
- ['0:54','Llega una silla','En nuestra mesa siempre hay silla para uno más. Axel Presidente 2027.']];
+ ['0:44','Kicillof escucha y mira a cámara','Podemos ordenar la economía, que el laburo alcance y tener un Estado que funcione. Sin dejar a nadie tirado.'],
+ ['0:54','Llega una silla · cordillera de fondo','En nuestra mesa siempre hay silla para uno más. Axel presidente 2027.']];
 const SPT=[0,6,12,18,24,30,36,44,54], SV=$('#spotV'); let spi=-1;
 SP.forEach((s,i)=>{const b=el('button',null,'<b>'+s[0]+'</b>'+s[1]); b.type='button'; b.onclick=()=>{selS(i); const go=()=>{SV.currentTime=SPT[i]+.05; SV.play().catch(()=>{});}; if(SV.readyState>=1) go(); else {SV.addEventListener('loadedmetadata',go,{once:true}); SV.load();}}; $('#spot').appendChild(b);});
 SV.addEventListener('timeupdate',()=>{let k=0; SPT.forEach((m,j)=>{if(SV.currentTime>=m) k=j;}); if(k!==spi) selS(k);});
@@ -1149,12 +1109,12 @@ selS(0);
 
 /* calendario mensual: va pasando solo */
 const EV={ '2027-6-1':[['ao','Producción y testeo del spot (todo junio)']],
- '2027-7-8':[['ai','Clase pública · Córdoba']], '2027-7-9':[['ai','Timbreo federal · La Rioja']], '2027-7-10':[['aai','Nuestra mesa de las 24 provincias · Tucumán']],
- '2027-7-17':[['ai','Yerbateros · Oberá']], '2027-7-19':[['ai','Estreno del spot']], '2027-7-22':[['ai','Streaming con jóvenes']], '2027-7-24':[['ao','Timbreo "Una silla más"']], '2027-7-31':[['ai','Productores · Paraná']],
+ '2027-7-8':[['ai','Clase pública · Córdoba']], '2027-7-9':[['ai','Timbreo federal · La Rioja']], '2027-7-10':[['aai','La Mesa Larga de las 24 provincias · Tucumán']],
+ '2027-7-17':[['ai','Estreno del spot'],['ai','Yerbateros · Oberá']], '2027-7-22':[['ai','Streaming con jóvenes']], '2027-7-24':[['ao','Timbreo "Una silla más"']], '2027-7-31':[['ai','Productores · Paraná']],
  '2027-8-5':[['aai','Cierre de las PASO · caravana en el conurbano']], '2027-8-8':[['el','PASO']], '2027-8-12':[['ai','Mesa de la unidad con los precandidatos']], '2027-8-14':[['ao','Timbreo "Una silla más"']], '2027-8-28':[['ao','Timbreo "Una silla más"']],
- '2027-9-2':[['ai','Día de la Industria · PyMEs']], '2027-9-11':[['ai','Recorrida productiva · Jujuy']], '2027-9-19':[['ai','Segunda ola del spot']], '2027-9-25':[['ai','Recorrida · Corrientes']], '2027-9-18':[['ao','Timbreo "Una silla más"']],
- '2027-10-3':[['deb','Primer debate presidencial']], '2027-10-5':[['ai','Mesa de la seguridad · conurbano']], '2027-10-9':[['ai','Recorrida · La Pampa']], '2027-10-10':[['deb','Segundo debate presidencial']], '2027-10-16':[['ao','Coordinación nacional de fiscales']], '2027-10-18':[['ai','Caravanas en el conurbano']], '2027-10-21':[['aai','Cierre en San Justo']], '2027-10-24':[['el','Elecciones generales']],
- '2027-11-6':[['ai','Recorridas de ampliación']], '2027-11-13':[['aai','Nuestra mesa de la segunda vuelta']], '2027-11-14':[['deb','Debate de segunda vuelta']], '2027-11-18':[['ai','Cierre de campaña']], '2027-11-21':[['el','Segunda vuelta']] };
+ '2027-9-2':[['ai','Día de la Industria · PyMEs']], '2027-9-11':[['ai','Recorrida productiva · Jujuy']], '2027-9-30':[['ai','Mesa con jóvenes · universidad pública']], '2027-9-19':[['ai','Segunda ola del spot']], '2027-9-25':[['ai','Recorrida · Corrientes']], '2027-9-18':[['ao','Timbreo "Una silla más"']],
+ '2027-10-2':[['aai','Mesa Abierta del Conurbano']], '2027-10-3':[['deb','Primer debate presidencial']], '2027-10-5':[['ai','Mesa de la seguridad · Lomas de Zamora']], '2027-10-9':[['ai','Recorrida · La Pampa']], '2027-10-10':[['deb','Segundo debate presidencial']], '2027-10-16':[['ao','Coordinación nacional de fiscales']], '2027-10-18':[['ai','Caravanas en el conurbano']], '2027-10-21':[['aai','Cierre: Nuestra mesa · San Justo']], '2027-10-24':[['el','Elecciones generales']],
+ '2027-11-6':[['ai','Recorridas de ampliación']], '2027-11-13':[['aai','Una mesa más: el ballotage']], '2027-11-14':[['deb','Debate de segunda vuelta']], '2027-11-18':[['ai','Cierre de campaña']], '2027-11-21':[['el','Segunda vuelta']] };
 const MESES=[[6,'Junio'],[7,'Julio'],[8,'Agosto'],[9,'Septiembre'],[10,'Octubre'],[11,'Noviembre']];
 let mi=1, calT=null, calPausa=false;
 const calG=$('#calGrid'), calM=$('#calMeses');
@@ -1175,7 +1135,7 @@ if(!reduce) setInterval(()=>{ const r=$('#s10').getBoundingClientRect(); if(calP
 window.resetCal=()=>{ calPausa=false; showMes(1); };
 
 /* créditos */
-fetch('fotos/creditos.json').then(r=>r.json()).then(c=>{$('#creditos').innerHTML=Object.entries(c).map(([k,v])=>'<li>'+k+': '+v.autor+' · '+v.licencia+' · <a href="'+v.url+'" target="_blank" rel="noopener">Wikimedia Commons</a></li>').join('');}).catch(()=>{});
+fetch('https://maiafleischman.github.io/AXELKICILLOF/fotos/creditos.json').then(r=>r.json()).then(c=>{$('#creditos').innerHTML=Object.entries(c).map(([k,v])=>'<li>'+k+': '+v.autor+' · '+v.licencia+' · <a href="'+v.url+'" target="_blank" rel="noopener">Wikimedia Commons</a></li>').join('');}).catch(()=>{});
 })();
 </script>
 </body>
